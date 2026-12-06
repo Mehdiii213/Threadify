@@ -24,6 +24,9 @@ export default function MentionsLegalesPage() {
           <li>
             E-mail : <Fill value={e.email} />
           </li>
+          <li>
+            Téléphone : <Fill value={e.phone} />
+          </li>
           {LEGAL.vatRegime === "tva20" ? (
             <li>
               N° de TVA intracommunautaire : <Fill value={e.vatNumber} />

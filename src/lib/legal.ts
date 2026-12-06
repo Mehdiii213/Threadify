@@ -7,13 +7,14 @@
 export const LEGAL = {
   siteName: "Threadify",
   editor: {
-    name: "[Votre nom et prénom, ou nom de la société]",
-    status: "[Entrepreneur individuel (micro-entreprise)]",
-    siret: "[Numéro SIRET]",
-    address: "[Adresse postale]",
-    email: "[Adresse e-mail de contact]",
-    publicationDirector: "[Nom du directeur de la publication]",
-    vatNumber: "[N° de TVA intracommunautaire, si vous en avez un]",
+    name: "Mehdi Mahieddine EI",
+    status: "entrepreneur individuel (micro-entreprise), nom commercial Threadify",
+    siret: "904 015 146 00049",
+    address: "38 allée Louis Breysse, 07700 Bourg-Saint-Andéol, France",
+    email: "contact@threadify.fr",
+    phone: "07 71 64 06 88",
+    publicationDirector: "Mehdi Mahieddine",
+    vatNumber: "[N° de TVA intracommunautaire, seulement si vous quittez la franchise de TVA]",
   },
   // Régime de TVA : "franchise" = TVA non applicable (art. 293 B du CGI),
   // "tva20" = prix TTC avec TVA à 20 %.
@@ -22,10 +23,10 @@ export const LEGAL = {
   mediator: "[Nom et site web du médiateur de la consommation choisi]",
   host: {
     name: "Netlify, Inc.",
-    address: "[Adresse de Netlify, Inc. à recopier depuis netlify.com/legal (San Francisco, États-Unis)]",
+    address: "101 2nd Street, San Francisco, CA 94105, États-Unis",
     website: "https://www.netlify.com",
   },
-  lastUpdate: "10 novembre 2026",
+  lastUpdate: "6 décembre 2026",
 };
 
 /** Taux de TVA appliqué aux abonnements (0 en franchise en base). */

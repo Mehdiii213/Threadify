@@ -368,6 +368,8 @@ Dans le conteneur : `service postgresql start`, base `threadify`, utilisateur `p
 - Bouton « Passer à l'annuel » : « Impossible d'ouvrir la page de paiement » — Stripe : « the subscription update feature in the portal configuration is disabled » (le plugin passe par le portail client pour modifier un abonnement existant) — activer `features.subscription_update` du portail (produits + prix autorisés) : fait en test par l'API, à faire en réel à l'étape 8c.
 - Test Playwright : formulaire d'inscription envoyé en GET (`/inscription?name=…&password=…`) — clic avant l'hydratation de la page en `npm run dev` — `waitForLoadState('networkidle')` avant de remplir.
 
+- **Base Supabase de production mise en pause le 2026-12-03 malgré le réveil quotidien** (`/api/sante` → 503 du 3 au 14 décembre, site en panne ; tâche GitHub en échec chaque jour sans que personne ne le voie) — un simple `SELECT 1` par le pooler ne compte apparemment pas comme « activité » pour Supabase (aucune doc officielle précise ; réponses de la communauté : il faut une vraie écriture) — `/api/sante` fait désormais un **upsert** d'une ligne « battement de cœur » (`rate_limit`, clé `threadify:battement-de-coeur`) ; projet à relancer par l'utilisateur (« Restore project »). Surveiller les e-mails GitHub « Run failed: Réveil de la base ».
+
 ## Questions ouvertes
 
 - Import d'article par URL (scraping) dans le MVP ou plus tard ?

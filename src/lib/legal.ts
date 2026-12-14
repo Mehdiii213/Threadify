@@ -20,13 +20,14 @@ export const LEGAL = {
   // "tva20" = prix TTC avec TVA à 20 %.
   vatRegime: "franchise" as "franchise" | "tva20", // micro-entreprise (2026-11-18)
   // Médiateur de la consommation (obligatoire pour vendre à des particuliers).
-  mediator: "[Nom et site web du médiateur de la consommation choisi]",
+  mediator:
+    "CM2C (Centre de la Médiation de la Consommation de Conciliateurs de Justice), 49 rue de Ponthieu, 75008 Paris — https://www.cm2c.net", // adhésion du 14/12/2026 au 14/12/2029,
   host: {
     name: "Netlify, Inc.",
     address: "101 2nd Street, San Francisco, CA 94105, États-Unis",
     website: "https://www.netlify.com",
   },
-  lastUpdate: "6 décembre 2026",
+  lastUpdate: "14 décembre 2026",
 };
 
 /** Taux de TVA appliqué aux abonnements (0 en franchise en base). */

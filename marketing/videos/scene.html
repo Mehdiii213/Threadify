@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;font-family:Inter,sans-serif}
+body{background:radial-gradient(circle at 30% 20%,#7C3AED 0%,#3B1D8F 45%,#1E1B4B 100%);color:#fff}
+.scene{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 110px 260px;text-align:center;opacity:0}
+.big{font-size:104px;font-weight:900;line-height:1.08;letter-spacing:-2px}
+.mid{font-size:84px;font-weight:800;line-height:1.25}
+.hl{background:#FDE047;color:#1E1B4B;padding:0 18px;border-radius:16px;display:inline-block}
+.word{position:relative;display:inline-block;font-size:96px;font-weight:800;margin:22px 0;opacity:0}
+.word .strike{position:absolute;left:-10px;top:52%;height:14px;background:#F87171;border-radius:7px;width:0}
+.app{width:860px;background:#fff;border-radius:40px;padding:56px;color:#1E1B4B;text-align:left;box-shadow:0 40px 100px rgba(0,0,0,.4)}
+.app .brand{display:flex;align-items:center;gap:20px;font-size:44px;font-weight:800;margin-bottom:44px}
+.label{font-size:34px;font-weight:700;color:#6B7280;margin-bottom:18px}
+.input{border:4px solid #7C3AED;border-radius:24px;padding:30px;font-size:46px;font-weight:600;min-height:220px;line-height:1.3}
+.caret{display:inline-block;width:5px;height:52px;background:#7C3AED;vertical-align:middle;margin-left:4px}
+.btn{margin-top:40px;background:#7C3AED;color:#fff;font-size:46px;font-weight:800;border-radius:24px;padding:30px;text-align:center}
+.track{position:relative;width:1080px;height:1100px}
+.slide{position:absolute;top:0;left:50%;width:800px;height:1000px;margin-left:-400px;background:#F5F3FF;color:#1E1B4B;border-radius:28px;padding:70px;text-align:left;display:flex;flex-direction:column;box-shadow:0 40px 100px rgba(0,0,0,.45)}
+.slide .num{font-size:60px;font-weight:900;color:#7C3AED}
+.slide h2{font-size:72px;font-weight:900;line-height:1.08;margin-top:30px}
+.slide p{font-size:42px;font-weight:500;line-height:1.35;margin-top:36px;color:#3730A3}
+.slide .foot{margin-top:auto;display:flex;align-items:center;gap:18px;font-size:30px;font-weight:700}
+.slide .av{width:64px;height:64px;border-radius:50%;background:#7C3AED;color:#fff;display:flex;align-items:center;justify-content:center;font-size:34px}
+.slide.cover{background:#7C3AED;color:#fff}
+.slide.cover h2{font-size:96px;margin-top:auto}
+.slide.cover .foot{margin-top:60px;justify-content:space-between}
+.tag{font-size:40px;font-weight:700;margin-bottom:40px;opacity:.85}
+.cta-url{margin-top:50px;font-size:80px;font-weight:900;background:#fff;color:#7C3AED;padding:24px 50px;border-radius:30px}
+</style></head><body>
+
+<div class="scene" id="s1"><div class="big" id="s1t">Tu passes<br><span class="hl">2 heures</span><br>sur UN carrousel&nbsp;?<br>😩</div></div>
+
+<div class="scene" id="s2">
+  <div class="word" id="w1">Rédiger…<span class="strike"></span></div>
+  <div class="word" id="w2">Découper…<span class="strike"></span></div>
+  <div class="word" id="w3">Mettre en page…<span class="strike"></span></div>
+</div>
+
+<div class="scene" id="s3"><div class="mid" id="s3t">Et si ça prenait<br><span class="hl" style="font-size:110px;margin-top:20px;white-space:nowrap">30 secondes&nbsp;?</span></div></div>
+
+<div class="scene" id="s4"><div class="app" id="app">
+  <div class="brand"><svg width="72" height="72" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#7c3aed"/><rect x="14" y="14" width="26" height="34" rx="5" fill="#fff" opacity=".45"/><rect x="24" y="16" width="26" height="34" rx="5" fill="#fff"/><rect x="29" y="24" width="16" height="4" rx="2" fill="#7c3aed"/><rect x="29" y="32" width="12" height="3" rx="1.5" fill="#c4b5fd"/><rect x="29" y="38" width="14" height="3" rx="1.5" fill="#c4b5fd"/></svg>Threadify</div>
+  <div class="label">Ton idée</div>
+  <div class="input"><span id="typed"></span><span class="caret" id="caret"></span></div>
+  <div class="label" style="margin-top:36px">Format : Carrousel LinkedIn</div>
+  <div class="btn" id="btn">Générer ✨</div>
+</div></div>
+
+<div class="scene" id="s5" style="padding-bottom:200px">
+  <div class="tag" id="s5tag">✨ Généré en quelques secondes</div>
+  <div class="track">
+    <div class="slide cover" id="c0"><div class="tag" style="margin:0;font-size:34px">CARROUSEL</div><h2>3 erreurs qui ruinent tes carrousels LinkedIn</h2><div class="foot"><span></span><span>Glisse →</span></div></div>
+    <div class="slide" id="c1"><div class="num">01</div><h2>Trop de texte</h2><p>Une idée par slide. Si on doit plisser les yeux, on swipe… vers la publication suivante.</p></div>
+    <div class="slide" id="c2"><div class="num">02</div><h2>Pas d'accroche</h2><p>La 1re slide décide de tout. Promets un bénéfice clair, tout de suite.</p></div>
+    <div class="slide" id="c3"><div class="num">03</div><h2>Aucun appel à l'action</h2><p>Termine toujours par une consigne : commente, enregistre, partage.</p></div>
+  </div>
+</div>
+
+<div class="scene" id="s6">
+  <svg id="logo" width="200" height="200" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#fff"/><rect x="14" y="14" width="26" height="34" rx="5" fill="#7c3aed" opacity=".45"/><rect x="24" y="16" width="26" height="34" rx="5" fill="#7c3aed"/><rect x="29" y="24" width="16" height="4" rx="2" fill="#fff"/><rect x="29" y="32" width="12" height="3" rx="1.5" fill="#c4b5fd"/><rect x="29" y="38" width="14" height="3" rx="1.5" fill="#c4b5fd"/></svg>
+  <div class="mid" style="margin-top:50px" id="s6t">Essaie<br>gratuitement 👇</div>
+  <div class="cta-url" id="url">threadify.fr</div>
+</div>
+
+<script>
+const $=id=>document.getElementById(id);
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const ease=x=>{x=clamp(x);return 1-Math.pow(1-x,3)};
+const back=x=>{x=clamp(x);const c=1.70158,c3=c+1;return 1+c3*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+// fenêtre d'une scène avec fondu d'entrée/sortie
+function win(t,a,b,f=0.25){return Math.min(ease((t-a)/f),ease((b-t)/f))}
+const IDEA="3 erreurs qui ruinent tes carrousels LinkedIn";
+window.render=function(t){
+  // S1 0–2.3
+  let o=win(t,0,2.3,0.2); $('s1').style.opacity=o;
+  $('s1t').style.transform=`scale(${0.6+0.4*back(t/0.45)})`;
+  // S2 2.3–5.3
+  $('s2').style.opacity=win(t,2.3,5.3,0.2);
+  [['w1',2.4],['w2',3.1],['w3',3.8]].forEach(([id,s])=>{
+    const w=$(id); w.style.opacity=ease((t-s)/0.25);
+    w.style.transform=`translateY(${40*(1-ease((t-s)/0.3))}px)`;
+    w.querySelector('.strike').style.width=`calc(${100*ease((t-s-0.45)/0.35)}% + 20px)`;
+    if(t<s+0.45) w.querySelector('.strike').style.width='0';
+    w.style.color=t>s+0.6?'rgba(255,255,255,.55)':'#fff';
+  });
+  // S3 5.3–8.1
+  $('s3').style.opacity=win(t,5.3,8.1,0.25);
+  $('s3t').style.transform=`scale(${0.7+0.3*back((t-5.3)/0.5)})`;
+  // S4 8.1–12.2
+  $('s4').style.opacity=win(t,8.1,12.2,0.25);
+  $('app').style.transform=`translateY(${120*(1-ease((t-8.1)/0.4))}px)`;
+  const n=Math.floor(clamp((t-8.6)/2.0)*IDEA.length); $('typed').textContent=IDEA.slice(0,n);
+  $('caret').style.opacity=(n<IDEA.length||Math.floor(t*3)%2===0)?1:0;
+  const press=t>11.2&&t<11.5; $('btn').style.transform=press?'scale(.94)':'scale(1)';
+  $('btn').textContent=t>11.35?'Génération… ⏳':'Générer ✨';
+  // S5 12.2–17.2 : défilement des slides
+  $('s5').style.opacity=win(t,12.2,17.2,0.25);
+  $('s5tag').style.transform=`scale(${0.8+0.2*back((t-12.3)/0.4)})`;
+  for(let i=0;i<4;i++){
+    const s=12.3+i*1.15; const p=(t-s);
+    const inP=ease(p/0.45); const outP=i<3?ease((p-1.15)/0.45):0;
+    const x=1100*(1-inP)-1100*outP;
+    const el=$('c'+i); el.style.transform=`translateX(${x}px) rotate(${(1-inP)*6-outP*6}deg)`;
+    el.style.opacity=(p<0||(i<3&&p>1.6))?0:1; el.style.zIndex=i;
+  }
+  // S6 17.2–20
+  $('s6').style.opacity=ease((t-17.2)/0.25);
+  $('logo').style.transform=`scale(${back((t-17.25)/0.5)})`;
+  $('s6t').style.opacity=ease((t-17.6)/0.3);
+  const pulse=t>18.3?1+0.05*Math.sin((t-18.3)*8):back((t-17.9)/0.4);
+  $('url').style.transform=`scale(${pulse})`;
+};
+</script></body></html>
